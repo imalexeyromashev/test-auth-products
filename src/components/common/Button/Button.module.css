@@ -1,0 +1,96 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.medium {
+  height: 40px;
+  padding: 0 16px;
+}
+
+.small {
+  height: 36px;
+  padding: 0 12px;
+}
+
+/* Типы */
+.primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.primary:hover {
+  background: #2563eb;
+}
+
+.secondary {
+  background: white;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+}
+
+.secondary:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+}
+
+.icon {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 8px;
+  background: white;
+  color: #6b7280;
+  border: 1px solid #e5e7eb;
+}
+
+.icon:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+}
+
+.iconCircle {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+  background: white;
+  color: #6b7280;
+  border: 1px solid #e5e7eb;
+}
+
+.iconCircle:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+}
+
+.addButton {
+  background: #3b82f6;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+}
+
+.addButton:hover {
+  background: #2563eb;
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
